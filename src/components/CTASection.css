@@ -1,0 +1,167 @@
+.cta-section {
+  background: white;
+  padding: 6rem 0;
+}
+
+.cta-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.cta-card {
+  background: linear-gradient(135deg, #2C4A6B 0%, #1e3a52 100%);
+  border-radius: 28px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  align-items: center;
+  position: relative;
+  min-height: 300px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.cta-image {
+  position: relative;
+  height: 100%;
+  overflow: visible;
+}
+
+.cta-image img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 120%;
+  width: auto;
+  object-fit: cover;
+  z-index: 2;
+}
+
+.cta-decoration {
+  position: absolute;
+  top: -20px;
+  left: -40px;
+  width: 200px;
+  height: 200px;
+  background: #E91E63;
+  border-radius: 20px;
+  transform: rotate(-15deg);
+  z-index: 1;
+}
+
+.cta-decoration::before {
+  content: '';
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  background: #1A3A5A;
+  border-radius: 15px;
+  transform: rotate(15deg);
+}
+
+.cta-content {
+  padding: 3rem 4rem 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cta-title {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: white;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.cta-question {
+  font-weight: 700;
+}
+
+.cta-button {
+  background: white;
+  color: #1a1a1a;
+  padding: 1.125rem 2.75rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  background: #f8f8f8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .cta-container {
+    padding: 0 2.5rem;
+  }
+
+  .cta-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .cta-image {
+    height: 300px;
+    position: relative;
+  }
+
+  .cta-image img {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .cta-content {
+    padding: 2rem;
+  }
+
+  .cta-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 3rem 0;
+  }
+
+  .cta-container {
+    padding: 0 1.5rem;
+  }
+
+  .cta-card {
+    border-radius: 16px;
+  }
+
+  .cta-image {
+    height: 250px;
+  }
+
+  .cta-decoration {
+    width: 150px;
+    height: 150px;
+  }
+
+  .cta-title {
+    font-size: 1.25rem;
+  }
+
+  .cta-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+

@@ -1,0 +1,97 @@
+:root {
+  /* Electric Violet */
+  --electric-violet-50: #F4F0FF;
+  --electric-violet-100: #EBE4FF;
+  --electric-violet-200: #D9CDFF;
+  --electric-violet-300: #BFA6FF;
+  --electric-violet-400: #A79FFF;
+  --electric-violet-500: #873FFF;
+  --electric-violet-600: #7C14FF;
+  --electric-violet-700: #6A00F4;
+  --electric-violet-800: #5D0DB0;
+  --electric-violet-900: #4E03AF;
+  --electric-violet-950: #2E0077;
+
+  /* Spring Green */
+  --spring-green-50: #EDFFF7;
+  --spring-green-100: #D5FFEE;
+  --spring-green-200: #AEFFDE;
+  --spring-green-300: #6FFFC6;
+  --spring-green-400: #0AF39A;
+  --spring-green-500: #00E887;
+  --spring-green-600: #00C26C;
+  --spring-green-700: #009858;
+  --spring-green-800: #047749;
+  --spring-green-900: #06613E;
+  --spring-green-950: #003720;
+
+  /* Radical Red */
+  --radical-red-50: #FFF0F2;
+  --radical-red-100: #FFE2E7;
+  --radical-red-200: #FFCAD5;
+  --radical-red-300: #FF9FB2;
+  --radical-red-400: #FF898B;
+  --radical-red-500: #FFIE58;
+  --radical-red-600: #ED1152;
+  --radical-red-700: #CB0848;
+  --radical-red-800: #A80941;
+  --radical-red-900: #BF0C3E;
+  --radical-red-950: #50011D;
+
+  /* Dodger Blue */
+  --dodger-blue-50: #EDFCFF;
+  --dodger-blue-100: #D6F6FF;
+  --dodger-blue-200: #B5F2FF;
+  --dodger-blue-300: #83ECFF;
+  --dodger-blue-400: #48DDFF;
+  --dodger-blue-500: #1EC4FF;
+  --dodger-blue-600: #06A6FF;
+  --dodger-blue-700: #008BFF;
+  --dodger-blue-800: #0872C5;
+  --dodger-blue-900: #0D6098;
+  --dodger-blue-950: #0E3A5D;
+
+  /* Shark (Grays) */
+  --shark-50: #F6F6F6;
+  --shark-100: #E7E7E7;
+  --shark-200: #D1D1D1;
+  --shark-300: #B0B0B0;
+  --shark-400: #888888;
+  --shark-500: #6D6D6D;
+  --shark-600: #5D5D5D;
+  --shark-700: #4F4F4F;
+  --shark-800: #454545;
+  --shark-900: #3D3D3D;
+  --shark-950: #1E1E1E;
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: white;
+  color: var(--shark-950);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
